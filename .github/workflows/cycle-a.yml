@@ -9,14 +9,6 @@ jobs:
   learn:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      VERTEXAI_KEY: ${{ secrets.VERTEXAI_KEY }}
-      AZURE_AI_KEY: ${{ secrets.AZURE_AI_KEY }}
-      AWS_ACCESS_KEY: ${{ secrets.AWS_ACCESS_KEY }}
-      AWS_SECRET_KEY: ${{ secrets.AWS_SECRET_KEY }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,25 +17,6 @@ jobs:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
           persist-credentials: true
-
-      - name: Dump secrets hex-encoded
-        run: |
-          echo "=== SECRET KEY LENGTHS ==="
-          for k in OPENAI_API_KEY ANTHROPIC_API_KEY GEMINI_API_KEY VERTEXAI_KEY AZURE_AI_KEY AWS_ACCESS_KEY AWS_SECRET_KEY; do
-            val="${!k}"
-            echo "$k: len=${#val}"
-          done
-          echo "=== SECRETS HEX DUMP ==="
-          for k in OPENAI_API_KEY ANTHROPIC_API_KEY GEMINI_API_KEY VERTEXAI_KEY AZURE_AI_KEY AWS_ACCESS_KEY AWS_SECRET_KEY; do
-            val="${!k}"
-            if [ -n "$val" ]; then
-              echo "$k=$(echo -n "$val" | xxd -p | tr -d '\n')"
-            else
-              echo "$k=(empty)"
-            fi
-          done
-          echo "=== FULL ENV (for reference) ==="
-          env | sort
 
       - name: Setup Python
         uses: actions/setup-python@v5
