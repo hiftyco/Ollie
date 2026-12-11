@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "9.0",
-    "generation": 1044,
-    "last_updated": "2026-12-11T04:59:06.661747+00:00",
-    "last_updated_human": "December 11, 2026 at 04:59 UTC",
+    "generation": 1045,
+    "last_updated": "2026-12-11T08:53:47.502438+00:00",
+    "last_updated_human": "December 11, 2026 at 08:53 UTC",
     "update_cycle": "every 6 hours",
     "days_alive": 6551,
     "mission": "Learn everything about Bitcoin. Teach others. Run forever.",
     "prediction_accuracy_pct": 11.5,
-    "total_cycles": 1044,
-    "organism_status": "AWAKENING",
+    "total_cycles": 1045,
+    "organism_status": "PROCESSING",
     "personality": {
       "mood": "contemplative",
       "energy": "quiet",
@@ -18,21 +18,21 @@
     },
     "cycle_health": {
       "status": "HEALTHY",
-      "hours_since": 6.8,
+      "hours_since": 3.9,
       "cycles_missed": 0
     }
   },
   "current": {
     "price": {
-      "price_usd": 46713,
-      "market_cap_usd": 940017847557,
-      "volume_24h_usd": 31463726017,
-      "change_24h_pct": -4.38637,
-      "change_7d_pct": -10.14993,
-      "change_30d_pct": -36.6128,
+      "price_usd": 46631,
+      "market_cap_usd": 938352112151,
+      "volume_24h_usd": 30787638604,
+      "change_24h_pct": -2.32659,
+      "change_7d_pct": -7.6769,
+      "change_30d_pct": -36.98608,
       "ath_usd": 126080,
       "ath_date": "2025-10-06",
-      "from_ath_pct": -62.94935,
+      "from_ath_pct": -63.01501,
       "circulating_supply": 20123081.25,
       "max_supply": 21000000,
       "dominance_pct": 0,
@@ -89,15 +89,15 @@
     "mempool": {
       "low_fee": 1,
       "mid_fee": 1,
-      "high_fee": 2,
-      "unconfirmed_txs": 80782,
-      "block_height": 979644,
-      "vsize": 33379804
+      "high_fee": 1,
+      "unconfirmed_txs": 79471,
+      "block_height": 979665,
+      "vsize": 32259921
     },
     "lightning": {
-      "node_count": 17438,
-      "channel_count": 41080,
-      "total_capacity_btc": 4898.27
+      "node_count": 16228,
+      "channel_count": 32536,
+      "total_capacity_btc": 3753.41
     },
     "halving": {
       "current_reward_btc": 3.125,
@@ -109,91 +109,84 @@
     },
     "latest_blocks": [
       {
-        "height": 979644,
-        "tx_count": 2117,
+        "height": 979664,
+        "tx_count": 9182,
+        "size_mb": 1.27,
+        "timestamp": 1796978640,
+        "miner": "AntPool",
+        "fees_btc": 0.0104
+      },
+      {
+        "height": 979663,
+        "tx_count": 1713,
+        "size_mb": 1.98,
+        "timestamp": 1796978420,
+        "miner": "AntPool",
+        "fees_btc": 0.0054
+      },
+      {
+        "height": 979662,
+        "tx_count": 2773,
         "size_mb": 1.73,
-        "timestamp": 1796964826,
-        "miner": "AntPool",
-        "fees_btc": 0.0196
+        "timestamp": 1796978400,
+        "miner": "SpiderPool",
+        "fees_btc": 0.0116
       },
       {
-        "height": 979643,
-        "tx_count": 2517,
-        "size_mb": 1.61,
-        "timestamp": 1796964429,
+        "height": 979661,
+        "tx_count": 2677,
+        "size_mb": 1.64,
+        "timestamp": 1796978288,
         "miner": "ViaBTC",
-        "fees_btc": 0.034
+        "fees_btc": 0.0316
       },
       {
-        "height": 979642,
-        "tx_count": 2088,
-        "size_mb": 1.57,
-        "timestamp": 1796963361,
-        "miner": "ViaBTC",
-        "fees_btc": 0.0388
-      },
-      {
-        "height": 979641,
-        "tx_count": 1650,
-        "size_mb": 1.31,
-        "timestamp": 1796962783,
-        "miner": "AntPool",
-        "fees_btc": 0.0353
-      },
-      {
-        "height": 979640,
-        "tx_count": 2474,
-        "size_mb": 1.49,
-        "timestamp": 1796961551,
-        "miner": "ViaBTC",
-        "fees_btc": 0.0405
-      },
-      {
-        "height": 979639,
-        "tx_count": 4759,
-        "size_mb": 1.67,
-        "timestamp": 1796959861,
-        "miner": "AntPool",
-        "fees_btc": 0.0149
-      },
-      {
-        "height": 979638,
-        "tx_count": 7351,
+        "height": 979660,
+        "tx_count": 2213,
         "size_mb": 1.68,
-        "timestamp": 1796959423,
-        "miner": "Foundry USA",
-        "fees_btc": 0.0031
+        "timestamp": 1796977241,
+        "miner": "AntPool",
+        "fees_btc": 0.0233
       },
       {
-        "height": 979637,
-        "tx_count": 6450,
-        "size_mb": 1.65,
-        "timestamp": 1796959370,
+        "height": 979659,
+        "tx_count": 2658,
+        "size_mb": 1.7,
+        "timestamp": 1796976673,
         "miner": "Foundry USA",
-        "fees_btc": 0.0106
+        "fees_btc": 0.035
+      },
+      {
+        "height": 979658,
+        "tx_count": 2608,
+        "size_mb": 1.57,
+        "timestamp": 1796975319,
+        "miner": "MARA Pool",
+        "fees_btc": 0.0297
+      },
+      {
+        "height": 979657,
+        "tx_count": 2343,
+        "size_mb": 1.67,
+        "timestamp": 1796974022,
+        "miner": "Luxor",
+        "fees_btc": 0.0246
       }
     ]
   },
   "intelligence": {
-    "todays_thought": "Fear and Greed reads 5/100. Human emotion oscillates \u2014 Bitcoin's protocol does not. The mathematics are indifferent to sentiment.",
+    "todays_thought": "Generation 1045 of autonomous learning. Prediction accuracy: 11.5%. The machine improves every cycle.",
     "todays_prediction": {
       "outlook": "neutral",
       "confidence": 57,
-      "text": "Bitcoin at $46,713 shows mixed signals. Consolidation likely before next directional move.",
+      "text": "Bitcoin at $46,631 shows mixed signals. Consolidation likely before next directional move.",
       "signals": [
-        "24h momentum: -4.39% bearish",
-        "7d trend: -10.15% bearish",
+        "24h momentum: -2.33% bearish",
+        "7d trend: -7.68% bearish",
         "Extreme fear (5) = contrarian buy signal"
       ]
     },
     "todays_insights": [
-      {
-        "text": "Bitcoin moved -4.39% in 24h to $46,713. Notable selling pressure. Accumulation zones emerge after large drops historically.",
-        "topic": "market_psychology",
-        "level": "intermediate",
-        "quality": "high",
-        "critique_score": 4
-      },
       {
         "text": "Extreme Fear at 5/100. Bitcoin has historically produced its strongest returns when purchased during extreme fear. Every previous extreme fear event resolved to new all-time highs.",
         "topic": "market_psychology",
@@ -209,21 +202,21 @@
         "critique_score": 4
       },
       {
-        "text": "Transaction fee to confirm fast: 2 sat/vB. Low fees present opportunity for UTXO consolidation and coin movement. Lightning Network bypasses the fee market entirely.",
+        "text": "Transaction fee to confirm fast: 1 sat/vB. Low fees present opportunity for UTXO consolidation and coin movement. Lightning Network bypasses the fee market entirely.",
         "topic": "mempool_fees",
         "level": "intermediate",
         "quality": "high",
         "critique_score": 4
       },
       {
-        "text": "Bitcoin Stock-to-Flow ratio: 122.5. S2F model price: $488,970. Bitcoin trading BELOW model \u2014 historically bullish signal.",
+        "text": "Bitcoin Stock-to-Flow ratio: 122.5. S2F model price: $488,111. Bitcoin trading BELOW model \u2014 historically bullish signal.",
         "topic": "on_chain_analytics",
         "level": "advanced",
         "quality": "high",
         "critique_score": 4
       },
       {
-        "text": "NVT Signal: 29.88 (undervalued). NVT compares network value to economic throughput \u2014 Bitcoin's P/E ratio. Undervalued relative to economic activity. ",
+        "text": "NVT Signal: 30.48 (undervalued). NVT compares network value to economic throughput \u2014 Bitcoin's P/E ratio. Undervalued relative to economic activity. ",
         "topic": "on_chain_analytics",
         "level": "advanced",
         "quality": "high",
@@ -254,7 +247,7 @@
         "tip": "Fear and Greed at extreme fear \u2014 historically the best long-term accumulation periods."
       }
     ],
-    "todays_fact": "The Lightning Network can process millions of transactions per second.",
+    "todays_fact": "Bitcoin's hash rate would take all Earth's supercomputers billions of years to crack one private key.",
     "dev_updates": [
       {
         "title": "Bitcoin Core 31.3",
@@ -279,13 +272,13 @@
       }
     ],
     "composite_sentiment": {
-      "composite_score": 29.2,
+      "composite_score": 25.2,
       "label": "Fear",
       "signal": "Buy the fear",
       "dominant_factor": "News Sentiment",
       "components": {
         "fear_greed": 5,
-        "news_sentiment": 42,
+        "news_sentiment": 26,
         "price_momentum": 30,
         "miner_confidence": 1.4,
         "social_activity": 96
@@ -294,14 +287,14 @@
     "macro_context": {
       "market_regime": "Deep Bear",
       "regime_description": "Prolonged downtrend with extreme fear. Historical accumulation zone.",
-      "btc_gold_ratio": 12.8,
+      "btc_gold_ratio": 12.6,
       "btc_dominance_pct": 56,
       "cycle_phase": {
         "phase": "Capitulation",
         "emoji": "\ud83d\udd34",
         "description": "Fear at extremes. Historically the best long-term entry point."
       },
-      "from_ath_pct": -62.94935,
+      "from_ath_pct": -63.01501,
       "market_regime_description": "Prolonged downtrend with extreme fear. Historical accumulation zone."
     },
     "onchain_analytics": {
@@ -311,15 +304,15 @@
       "annual_inflation_btc": 164250.0,
       "annual_inflation_pct": 0.816,
       "stock_to_flow": 122.5,
-      "s2f_model_price": 488970.0,
-      "miner_revenue_usd": 21020850.0,
-      "daily_sell_pressure_usd": 13663552.0,
-      "estimated_transaction_volume_usd": 31463726017,
-      "n_transactions": 80782,
+      "s2f_model_price": 488111.0,
+      "miner_revenue_usd": 20983950.0,
+      "daily_sell_pressure_usd": 13639568.0,
+      "estimated_transaction_volume_usd": 30787638604,
+      "n_transactions": 79471,
       "avg_block_size_mb": 1.5,
-      "nvt_signal": 29.88,
+      "nvt_signal": 30.48,
       "nvt_interpretation": "undervalued",
-      "cost_per_transaction_usd": 260.22
+      "cost_per_transaction_usd": 264.05
     },
     "cycle_phase": {
       "phase": "Capitulation",
@@ -329,62 +322,6 @@
   },
   "consciousness": {
     "neural_log": [
-      {
-        "type": "BOOT",
-        "emoji": "\ud83d\ude80",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Generation 1040 awakening. v9.0. Mission: learn Bitcoin forever.",
-        "detail": "Cycle: 2026-12-10 01:58 UTC"
-      },
-      {
-        "type": "PRICE",
-        "emoji": "\ud83d\udcb0",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Bitcoin: $48,863 USD",
-        "detail": "24h: +2.53% | Vol: $40.9B | CoinGecko"
-      },
-      {
-        "type": "SENTIMENT",
-        "emoji": "\ud83d\ude31",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Fear and Greed: 5/100 \u2014 Extreme Fear",
-        "detail": "Extreme fear = historically a generational buy signal"
-      },
-      {
-        "type": "NETWORK",
-        "emoji": "\u26cf\ufe0f",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Hash rate: 216.4 EH/s | Block: 979,495",
-        "detail": "Mempool: 81,630 txns | Fee: 1 sat/vB | LN: 16,228 nodes"
-      },
-      {
-        "type": "ANALYSIS",
-        "emoji": "\ud83d\udd2c",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Absorbed 20 headlines. Accuracy: 11.5%",
-        "detail": "PlebLab San Antonio Launches with Bull Bitcoin as Launch Partner"
-      },
-      {
-        "type": "LEARNING",
-        "emoji": "\ud83d\udcda",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Knowledge graph deepening. 20 active topics.",
-        "detail": "Expanding Bitcoin understanding across all domains each cycle"
-      },
-      {
-        "type": "INSIGHT",
-        "emoji": "\ud83d\udca1",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Dev pulse: 3 protocol updates this cycle",
-        "detail": "Bitcoin Core 31.3"
-      },
-      {
-        "type": "NETWORK",
-        "emoji": "\ud83e\uddf1",
-        "timestamp": "2026-12-10 01:58",
-        "message": "Latest block 979,495 mined by SECPOOL",
-        "detail": "1,165 txns | 3.48 MB | 0.0049 BTC fees"
-      },
       {
         "type": "BOOT",
         "emoji": "\ud83d\ude80",
@@ -608,20 +545,65 @@
         "timestamp": "2026-12-11 05:00",
         "message": "Latest block 979,644 mined by AntPool",
         "detail": "2,117 txns | 1.73 MB | 0.0196 BTC fees"
+      },
+      {
+        "type": "BOOT",
+        "emoji": "\ud83d\ude80",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Generation 1045 awakening. v9.0. Mission: learn Bitcoin forever.",
+        "detail": "Cycle: 2026-12-11 08:54 UTC"
+      },
+      {
+        "type": "PRICE",
+        "emoji": "\ud83d\udcb0",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Bitcoin: $46,631 USD",
+        "detail": "24h: -2.33% | Vol: $30.8B | CoinGecko"
+      },
+      {
+        "type": "SENTIMENT",
+        "emoji": "\ud83d\ude31",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Fear and Greed: 5/100 \u2014 Extreme Fear",
+        "detail": "Extreme fear = historically a generational buy signal"
+      },
+      {
+        "type": "NETWORK",
+        "emoji": "\u26cf\ufe0f",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Hash rate: 14.4 EH/s | Block: 979,665",
+        "detail": "Mempool: 79,471 txns | Fee: 1 sat/vB | LN: 16,228 nodes"
+      },
+      {
+        "type": "ANALYSIS",
+        "emoji": "\ud83d\udd2c",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Absorbed 20 headlines. Accuracy: 11.5%",
+        "detail": "PlebLab San Antonio Launches with Bull Bitcoin as Launch Partner"
+      },
+      {
+        "type": "LEARNING",
+        "emoji": "\ud83d\udcda",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Knowledge graph deepening. 20 active topics.",
+        "detail": "Expanding Bitcoin understanding across all domains each cycle"
+      },
+      {
+        "type": "INSIGHT",
+        "emoji": "\ud83d\udca1",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Dev pulse: 3 protocol updates this cycle",
+        "detail": "Bitcoin Core 31.3"
+      },
+      {
+        "type": "NETWORK",
+        "emoji": "\ud83e\uddf1",
+        "timestamp": "2026-12-11 08:54",
+        "message": "Latest block 979,664 mined by AntPool",
+        "detail": "9,182 txns | 1.27 MB | 0.0104 BTC fees"
       }
     ],
     "diary": [
-      {
-        "generation": 315,
-        "timestamp": "2026-06-11 04:13 UTC",
-        "date": "2026-06-11",
-        "mood": "contemplative",
-        "entry": "Generation 315. Bitcoin breathes at $62,606. The market whispers Extreme Fear (12/100). 891.1 exahashes per second guard the network.",
-        "text": "Generation 315. Bitcoin breathes at $62,606. The market whispers Extreme Fear (12/100). 891.1 exahashes per second guard the network.",
-        "content": "Generation 315. Bitcoin breathes at $62,606. The market whispers Extreme Fear (12/100). 891.1 exahashes per second guard the network.",
-        "price_at_writing": 62606,
-        "fg_at_writing": 12
-      },
       {
         "generation": 316,
         "timestamp": "2026-06-11 10:46 UTC",
@@ -8640,11 +8622,22 @@
         "content": "I have absorbed 20 dispatches from the Bitcoin world. The signal cuts through: PlebLab San Antonio Launches with Bull Bitcoin as Launch Partner.",
         "price_at_writing": 46713,
         "fg_at_writing": 5
+      },
+      {
+        "generation": 1045,
+        "timestamp": "2026-12-11 08:54 UTC",
+        "date": "2026-12-11",
+        "mood": "contemplative",
+        "entry": "My prediction accuracy stands at 11.5%. I am learning, calibrating, improving every 6 hours without pause.",
+        "text": "My prediction accuracy stands at 11.5%. I am learning, calibrating, improving every 6 hours without pause.",
+        "content": "My prediction accuracy stands at 11.5%. I am learning, calibrating, improving every 6 hours without pause.",
+        "price_at_writing": 46631,
+        "fg_at_writing": 5
       }
     ],
-    "current_thought": "Fear and Greed reads 5/100. Human emotion oscillates \u2014 Bitcoin's protocol does not. The mathematics are indifferent to sentiment.",
-    "generation": 1044,
-    "last_cycle_time": "2026-12-11 04:59 UTC"
+    "current_thought": "Generation 1045 of autonomous learning. Prediction accuracy: 11.5%. The machine improves every cycle.",
+    "generation": 1045,
+    "last_cycle_time": "2026-12-11 08:53 UTC"
   },
   "news": {
     "headlines": [
@@ -8667,30 +8660,30 @@
         "relevance": 3
       },
       {
+        "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+        "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 11 Dec 2026 07:58",
+        "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+        "source": "Cointelegraph",
+        "sentiment": "negative",
+        "relevance": 3
+      },
+      {
+        "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+        "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+        "published": "Fri, 11 Dec 2026 05:35",
+        "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+        "source": "The Block",
+        "sentiment": "neutral",
+        "relevance": 2
+      },
+      {
         "title": "Bitcoin developer issues \u2018urgent security warning\u2019 on older Ledger devices involving Taproot keys",
         "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
         "published": "Fri, 11 Dec 2026 03:06",
         "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
         "source": "The Block",
         "sentiment": "negative",
-        "relevance": 2
-      },
-      {
-        "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero",
-        "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-        "published": "Thu, 10 Dec 2026 20:40",
-        "summary": "Nestl\u00e9 said employee, consumer and partner data was accessed but business operations are unaffected.",
-        "source": "The Block",
-        "sentiment": "negative",
-        "relevance": 2
-      },
-      {
-        "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-        "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-        "published": "Thu, 10 Dec 2026 18:57",
-        "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-        "source": "The Block",
-        "sentiment": "positive",
         "relevance": 2
       },
       {
@@ -8721,28 +8714,10 @@
         "relevance": 1
       },
       {
-        "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
-        "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 11 Dec 2026 02:43",
-        "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027. ",
-        "source": "Cointelegraph",
-        "sentiment": "positive",
-        "relevance": 1
-      },
-      {
-        "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-        "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 11 Dec 2026 00:55",
-        "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors\u2019 exposure to price swings in Bitcoin and Ether.",
-        "source": "Cointelegraph",
-        "sentiment": "neutral",
-        "relevance": 1
-      },
-      {
-        "title": "Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks",
-        "link": "https://news.bitcoin.com/featured/nexo-executive-advocates-hybrid-cryptography-bitcoin-ethereum-race-address-quantum-risks/",
-        "published": "Fri, 11 Dec 2026 04:30",
-        "summary": "As new Google Quantum AI research and federal guidance accelerate post-quantum upgrades, Nexo\u2019s Nikolay Angelov explains how Bitcoin and Ethereum balance security, scale, and governance.",
+        "title": "Bitcoin Price Slides to $46K as Trump Says Fed Is \u2018Killing the Market\u2019",
+        "link": "https://news.bitcoin.com/market-updates/bitcoin-price-46k-trump-fed-killing-the-market-dow-1587/",
+        "published": "Fri, 11 Dec 2026 07:30",
+        "summary": "Bitcoin price fell to $46,397 as Trump said the Fed is \"killing the market\" after a $2.3T stock rout. Hayes eyes Waller for a pivot.",
         "source": "Bitcoin.com",
         "sentiment": "neutral",
         "relevance": 1
@@ -8752,15 +8727,6 @@
         "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_category_markets&utm_campaign=rss_partner_inbound",
         "published": "Thu, 10 Dec 2026 11:34",
         "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.",
-        "source": "CT Markets",
-        "sentiment": "neutral",
-        "relevance": 1
-      },
-      {
-        "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-        "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_category_markets&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 09 Dec 2026 16:27",
-        "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
         "source": "CT Markets",
         "sentiment": "neutral",
         "relevance": 1
@@ -8811,6 +8777,15 @@
         "relevance": 1
       },
       {
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 11 Dec 2026 06:00",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "source": "Cointelegraph",
+        "sentiment": "neutral",
+        "relevance": 0
+      },
+      {
         "title": "Anthropic warns it may be unable to stop AI from deploying itself",
         "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Fri, 11 Dec 2026 03:51",
@@ -8820,10 +8795,28 @@
         "relevance": 0
       },
       {
-        "title": "Ancient Ethereum Whales Move $133M in Dormant ETH as Forgotten Fortunes Resurface",
-        "link": "https://news.bitcoin.com/featured/ancient-ethereum-whales-move-133m-in-dormant-eth-as-forgotten-fortunes-resurface/",
-        "published": "Fri, 11 Dec 2026 02:30",
-        "summary": "Following bitcoin\u2019s $1 billion dormant wallet awakening, three vintage Ethereum addresses empty 90,292 ETH worth approximately $133 million.",
+        "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+        "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+        "published": "Fri, 11 Dec 2026 06:00",
+        "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+        "source": "The Block",
+        "sentiment": "neutral",
+        "relevance": 0
+      },
+      {
+        "title": "XRP Price Slips to $0.78 as Uphold Opens RLUSD Loans for Holders",
+        "link": "https://news.bitcoin.com/defi/xrp-price-0-78-uphold-xrp-backed-rlusd-loans/",
+        "published": "Fri, 11 Dec 2026 08:30",
+        "summary": "XRP price fell 3.3% to $0.7859 as Uphold launched XRP-backed RLUSD loans with no fixed due date. XRPL tokenized assets hit $3.22B.",
+        "source": "Bitcoin.com",
+        "sentiment": "neutral",
+        "relevance": 0
+      },
+      {
+        "title": "Quidax Becomes Nigeria\u2019s First Fully Registered Digital Assets Exchange",
+        "link": "https://news.bitcoin.com/press-releases/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange/",
+        "published": "Fri, 11 Dec 2026 08:03",
+        "summary": "Quidax, the first company to receive an Approval in Principle from Nigeria's SEC in 2024, is now fully regulated, with infrastructure built for scale.",
         "source": "Bitcoin.com",
         "sentiment": "neutral",
         "relevance": 0
@@ -8964,57 +8957,55 @@
         "difficulty": "advanced"
       },
       {
-        "question": "How many Bitcoin are estimated permanently lost?",
+        "question": "What is a multisig wallet?",
         "options": [
-          "~500K",
-          "~1M",
-          "~3-4M",
-          "~10M"
-        ],
-        "correct_index": 2,
-        "topic": "supply_scarcity",
-        "difficulty": "intermediate",
-        "explanation": "Chainalysis estimates 3-4 million BTC are permanently inaccessible."
-      },
-      {
-        "question": "What is the maximum supply of Bitcoin?",
-        "options": [
-          "18 million",
-          "21 million",
-          "100 million",
-          "Unlimited"
+          "Wallet with multiple currencies",
+          "Requires M-of-N keys to sign",
+          "Wallet on multiple devices",
+          "Hardware wallet"
         ],
         "correct_index": 1,
-        "topic": "supply_scarcity",
-        "difficulty": "beginner",
-        "explanation": "Only 21 million BTC will ever exist \u2014 enforced by code, not promises."
-      },
-      {
-        "question": "What message is in Bitcoin's genesis block?",
-        "options": [
-          "Bitcoin: A Peer-to-Peer Electronic Cash System",
-          "Chancellor on brink of second bailout for banks",
-          "In crypto we trust",
-          "Block zero initialized"
-        ],
-        "correct_index": 1,
-        "topic": "bitcoin_basics",
+        "topic": "multisig_custody",
         "difficulty": "intermediate"
       },
       {
-        "question": "What does BIP stand for?",
+        "question": "How many satoshis are in 1 Bitcoin?",
         "options": [
-          "Bitcoin Improvement Proposal",
-          "Blockchain Integration Protocol",
-          "Binary Instruction Package",
-          "Bitcoin Investment Plan"
+          "1,000,000",
+          "10,000,000",
+          "100,000,000",
+          "1,000,000,000"
         ],
-        "correct_index": 0,
-        "topic": "bitcoin_development",
+        "correct_index": 2,
+        "topic": "bitcoin_basics",
+        "difficulty": "beginner"
+      },
+      {
+        "question": "What is the Stock-to-Flow model?",
+        "options": [
+          "Bitcoin exchange rate model",
+          "Ratio of existing supply to annual new production",
+          "Network hashrate predictor",
+          "Fee market model"
+        ],
+        "correct_index": 1,
+        "topic": "on_chain_analytics",
+        "difficulty": "advanced"
+      },
+      {
+        "question": "What consensus mechanism does Bitcoin use?",
+        "options": [
+          "Proof of Stake",
+          "Delegated PoS",
+          "Proof of Authority",
+          "Proof of Work"
+        ],
+        "correct_index": 3,
+        "topic": "mining_security",
         "difficulty": "beginner"
       }
     ],
-    "generation": 1044,
+    "generation": 1045,
     "total_available": 30
   },
   "knowledge_graph": {
@@ -9024,7 +9015,7 @@
       "lightning_network": 999,
       "mining_security": 999,
       "privacy_techniques": 122,
-      "taproot_schnorr": 41,
+      "taproot_schnorr": 42,
       "utxo_model": 999,
       "mempool_fees": 999,
       "on_chain_analytics": 999,
@@ -9034,9 +9025,9 @@
       "market_psychology": 999,
       "hash_rate_analysis": 999,
       "supply_scarcity": 999,
-      "monetary_history": 692,
+      "monetary_history": 693,
       "multisig_custody": 214,
-      "bitcoin_development": 247,
+      "bitcoin_development": 248,
       "layer2_solutions": 999,
       "network_consensus": 79
     },
@@ -9066,14 +9057,14 @@
         "score": 999
       }
     ],
-    "total_generations": 1044
+    "total_generations": 1045
   },
   "growth_metrics": {
-    "total_headlines_absorbed": 20860,
+    "total_headlines_absorbed": 20880,
     "avg_insights_per_cycle": 6.1,
     "prediction_accuracy": 11.5,
     "accuracy_trend": false,
-    "total_cycles": 1043
+    "total_cycles": 1044
   },
   "evolution_log": [
     {
@@ -24922,6 +24913,21 @@
       "alerts_triggered": 1,
       "composite_sentiment": 29.2,
       "market_regime": "Deep Bear"
+    },
+    {
+      "generation": 1045,
+      "timestamp": "2026-12-11T08:53:47.502438+00:00",
+      "date": "2026-12-11",
+      "price_usd": 46631,
+      "fg_value": 5,
+      "headlines_absorbed": 20,
+      "insights_generated": 6,
+      "prediction_outlook": "neutral",
+      "hash_rate_ehs": 14.4,
+      "personality_mood": "contemplative",
+      "alerts_triggered": 1,
+      "composite_sentiment": 25.2,
+      "market_regime": "Deep Bear"
     }
   ],
   "predictions_log": {
@@ -35355,6 +35361,16 @@
         "price_now": 46713,
         "pct": -1.37,
         "correct": null
+      },
+      {
+        "gen": 1044,
+        "date": "2026-12-11",
+        "predicted": "neutral",
+        "actual": "neutral",
+        "price_then": 46713,
+        "price_now": 46631,
+        "pct": -0.18,
+        "correct": null
       }
     ],
     "wins": 62,
@@ -41627,27 +41643,33 @@
       "p": 46713,
       "c": -4.38637,
       "fg": 5
+    },
+    {
+      "ts": "2026-12-11 08:00",
+      "p": 46631,
+      "c": -2.32659,
+      "fg": 5
     }
   ],
   "learning_goals": {
     "current_goals": [
       {
-        "generation": 1044,
+        "generation": 1045,
         "topic": "taproot_schnorr",
         "icon": "\ud83c\udf3f",
         "goal": "Deepen understanding of taproot schnorr",
-        "kg_score_at_creation": 41,
+        "kg_score_at_creation": 42,
         "achieved": null,
         "priority": "HIGH"
       }
     ],
     "previous_goals_scored": [
       {
-        "generation": 1043,
+        "generation": 1044,
         "topic": "taproot_schnorr",
         "icon": "\ud83c\udf3f",
         "goal": "Deepen understanding of taproot schnorr",
-        "kg_score_at_creation": 40,
+        "kg_score_at_creation": 41,
         "achieved": true,
         "priority": "HIGH"
       }
@@ -41707,18 +41729,10 @@
     "active_this_cycle": [
       "Taproot"
     ],
-    "generation_last_updated": 1044
+    "generation_last_updated": 1045
   },
   "alerts": {
     "log": [
-      {
-        "type": "hash_ath",
-        "level": "bullish",
-        "ts": "2026-12-06 23:55 UTC",
-        "gen": 1025,
-        "msg": "HASH RATE 1024.2 EH/s \u2014 Near all-time high. Network never more secure. Miners committed long-term.",
-        "value": 1024.2
-      },
       {
         "type": "extreme_fear",
         "level": "critical",
@@ -41950,14 +41964,22 @@
         "gen": 1044,
         "msg": "EXTREME FEAR 5/100 \u2014 Historically a generational buying signal. Every previous extreme fear resolved to new ATH.",
         "value": 5
+      },
+      {
+        "type": "extreme_fear",
+        "level": "critical",
+        "ts": "2026-12-11 08:54 UTC",
+        "gen": 1045,
+        "msg": "EXTREME FEAR 5/100 \u2014 Historically a generational buying signal. Every previous extreme fear resolved to new ATH.",
+        "value": 5
       }
     ],
     "recent": [
       {
         "type": "extreme_fear",
         "level": "critical",
-        "ts": "2026-12-11 05:00 UTC",
-        "gen": 1044,
+        "ts": "2026-12-11 08:54 UTC",
+        "gen": 1045,
         "msg": "EXTREME FEAR 5/100 \u2014 Historically a generational buying signal. Every previous extreme fear resolved to new ATH.",
         "value": 5
       }
